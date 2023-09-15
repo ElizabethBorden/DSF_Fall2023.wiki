@@ -22,6 +22,7 @@ I really like the idea of open science in general - especially publications. I t
 ### Bud:
 Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
 
+I like the idea of "Nothing about us without us" and would like to explore how to better integrate this into my future career. I know there are often limitations on communications with patients in clinical studies, but I wonder if there are other ways to give the data back to the community at large even if not to the specific individuals that the data came from? E.g. I have heard scientists discuss giving town hall discussions or seminars on research to the hospital where the data was collected.
 
 ### Thorn:
 Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
@@ -31,7 +32,7 @@ I struggle with the idea of open methods. In theory, it sounds great that every 
 ### Additional thought
 Write anything that you think would be important for YOU later on.
 
-I was excited about the awesome-open-science software list and would like to explore this list and what it contains more.
+I was excited about the awesome-open-science software list and the carpentries and would like to explore these more.
 
 ****
 
